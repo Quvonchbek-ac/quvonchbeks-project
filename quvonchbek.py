@@ -1,16 +1,16 @@
-# from unittest import case
-#
-# c = input("klm;lrg[p;kmkknm'lklm/km/l").lower()
-# k1 = int(input("birimchi buyruq (0-onga 1-chapga 2-180): "))
-# k2 = int(input("ikkinchi buyruq (0-onga 1-chapga 2-180): "))
-#
-#
-#
-#
-# chapga = {"s": "g","g":"j","j":"q","q":"s"}
-# onga = {"s":"q","q":"j","j":"g","g":"s"}
-# teskari = {"s": "j","j": "s","q":"g","g":"q"}
-#
+from unittest import case
+
+c = input("klm;lrg[p;kmkknm'lklm/km/l").lower()
+k1 = int(input("birimchi buyruq (0-onga 1-chapga 2-180): "))
+k2 = int(input("ikkinchi buyruq (0-onga 1-chapga 2-180): "))
+
+
+
+
+chapga = {"s": "g","g":"j","j":"q","q":"s"}
+onga = {"s":"q","q":"j","j":"g","g":"s"}
+teskari = {"s": "j","j": "s","q":"g","g":"q"}
+
 
 
 
